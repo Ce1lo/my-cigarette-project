@@ -1,6 +1,20 @@
 export const CONFIG = {
     emberColor: 0xff3300,
-    smokeDensity: 500,
-    windStrength: 0.5,
-    glowIntensity: 1.5
+    glowIntensity: 1.5,
+    enableMovement: false,
+    smokeDensity: 480,
+    smokeDensityMin: 180,
+    smokeDensityMax: 480,
+    smokeRadiusMin: 0.27,
+    smokeRadiusMax: 0.48,
+    smokeOpacityMin: 1.1,
+    smokeOpacityMax: 2.0,
+    smokeSpacingMin: 0.0,
+    smokeSpacingMax: 0.1,
+    windStrength: 1.05,
+    windChangeMin: 1,
+    windChangeMax: 17,
+    windDirectionDeg: 0,
+    windSpreadDeg: 180,
+    oxygenLevel: 1.0
 };

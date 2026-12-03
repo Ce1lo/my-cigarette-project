@@ -1,0 +1,18 @@
+{
+  "enableMovement": false,
+  "glowIntensity": 2.2,
+  "oxygenLevel": 2.0,
+  "smokeDensityMin": 1250,
+  "smokeDensityMax": 2000,
+  "smokeRadiusMin": 1.44,
+  "smokeRadiusMax": 2.0,
+  "smokeOpacityMin": 0.7,
+  "smokeOpacityMax": 1.85,
+  "smokeSpacingMin": 0.0,
+  "smokeSpacingMax": 0.26,
+  "windStrength": 2.0,
+  "windChangeMin": 1.0,
+  "windChangeMax": 3.5,
+  "windDirectionDeg": 215.0,
+  "windSpreadDeg": 180.0
+}
